@@ -1,0 +1,13 @@
+{
+  "name": "splitright",
+  "version": "1.0.0",
+  "description": "Shared expenses app — Spreetail assignment",
+  "scripts": {
+    "setup": "bash start.sh",
+    "dev:api": "cd backend && npm run dev",
+    "dev:ui": "cd frontend && npm run dev",
+    "seed": "cd backend && node src/db/seed.js",
+    "build": "cd frontend && npm run build"
+  },
+  "workspaces": ["backend", "frontend"]
+}
